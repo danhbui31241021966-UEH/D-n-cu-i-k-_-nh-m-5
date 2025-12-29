@@ -1,0 +1,14 @@
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\GAME - Nhóm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\GAME - Nhóm.AssemblyInfoInputs.cache
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\GAME - Nhóm.AssemblyInfo.cs
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\GAME - Nhóm.csproj.CoreCompileInputs.cache
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\bin\Debug\net9.0\GAME - Nhóm.exe
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\bin\Debug\net9.0\GAME - Nhóm.deps.json
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\bin\Debug\net9.0\GAME - Nhóm.runtimeconfig.json
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\bin\Debug\net9.0\GAME - Nhóm.dll
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\bin\Debug\net9.0\GAME - Nhóm.pdb
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\GAME - Nhóm.dll
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\refint\GAME - Nhóm.dll
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\GAME - Nhóm.pdb
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\GAME - Nhóm.genruntimeconfig.cache
+C:\Users\CÔNG DANH\Desktop\GAME - Nhóm\obj\Debug\net9.0\ref\GAME - Nhóm.dll
